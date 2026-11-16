@@ -16,7 +16,7 @@
  * Plugin Name: Revive Social
  * Plugin URI: https://revive.social/
  * Description: WordPress plugin that automatically schedules and posts your content to multiple social networks (including Facebook, X, LinkedIn, and Instagram), helping you promote and drive more traffic to your website. For questions, comments, or feature requests, <a href="http://revive.social/support/?utm_source=plugindesc&utm_medium=announce&utm_campaign=top">contact </a> us!
- * Version:           9.4.5
+ * Version:           9.4.6
  * Author:            revive.social
  * Author URI:        https://revive.social/
  * WordPress Available:  yes
@@ -60,7 +60,7 @@ function rop_buffer_present_notice() {
 	?>
 
 	<div class="notice notice-error is-dismissible">
-		<?php echo sprintf( __( '%1$s %2$sRevive Social:%3$s You have Buffer account(s) connected to Revive Social. You need to remove these accounts to avoid issues with the plugin. Plugin has been deactivated. %4$sClick here to read the article with the fix.%5$s %6$s', 'tweet-old-post' ), '<p>', '<b>', '</b>', '<a href="https://docs.revive.social/article/1318-fix-php-fatal-error-uncaught-exception-invalid-service-name-given" target="_blank">', '</a>', '</p>' ); ?>
+		<?php echo sprintf( __( '%1$s %2$sRevive Social:%3$s You have Buffer account(s) connected to Revive Social. You need to remove these accounts to avoid issues with the plugin. Plugin has been deactivated. %4$sContact our support team if you need help.%5$s %6$s', 'tweet-old-post' ), '<p>', '<b>', '</b>', '<a href="https://revive.social/support/" target="_blank">', '</a>', '</p>' ); ?>
 	</div>
 	<?php
 }
@@ -106,7 +106,7 @@ function rop_php_notice() {
 	?>
 
 	<div class="notice notice-error is-dismissible">
-		<?php echo sprintf( __( '%1$s You\'re using a PHP version lower than 7.4! Revive Social requires at least %2$sPHP 7.4%3$s to function properly. Plugin has been deactivated. %4$sLearn more here%5$s. %6$s', 'tweet-old-post' ), '<p>', '<b>', '</b>', '<a href="https://docs.revive.social/article/947-how-to-update-your-php-version" target="_blank">', '</a>', '</p>' ); ?>
+		<?php echo sprintf( __( '%1$s You\'re using a PHP version lower than 7.4! Revive Social requires at least %2$sPHP 7.4%3$s to function properly. Plugin has been deactivated. %4$sLearn more here%5$s. %6$s', 'tweet-old-post' ), '<p>', '<b>', '</b>', '<a href="https://docs.revive.social/general-guides/how-to-update-your-php-version?utm_source=wpadmin&amp;utm_medium=admin-notice&amp;utm_campaign=php-version&amp;utm_content=docsrevivesocialgeneral-guideshow-to-update-your-php-version" target="_blank">', '</a>', '</p>' ); ?>
 	</div>
 	<?php
 }
@@ -157,7 +157,7 @@ function run_rop() {
 	$use_remote_cron = filter_var( $use_remote_cron, FILTER_VALIDATE_BOOLEAN );
 	define( 'ROP_CRON_ALTERNATIVE', $use_remote_cron );
 
-	define( 'ROP_LITE_VERSION', '9.4.5' );
+	define( 'ROP_LITE_VERSION', '9.4.6' );
 	define( 'ROP_LITE_BASE_FILE', __FILE__ );
 	$debug = false;
 	if ( function_exists( 'wp_get_environment_type' ) ) {
