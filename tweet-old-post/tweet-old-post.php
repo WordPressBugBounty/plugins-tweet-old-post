@@ -16,7 +16,7 @@
  * Plugin Name: Revive Social
  * Plugin URI: https://revive.social/
  * Description: WordPress plugin that automatically schedules and posts your content to multiple social networks (including Facebook, X, LinkedIn, and Instagram), helping you promote and drive more traffic to your website. For questions, comments, or feature requests, <a href="http://revive.social/support/?utm_source=plugindesc&utm_medium=announce&utm_campaign=top">contact </a> us!
- * Version:           9.4.6
+ * Version:           9.4.7
  * Author:            revive.social
  * Author URI:        https://revive.social/
  * WordPress Available:  yes
@@ -157,7 +157,7 @@ function run_rop() {
 	$use_remote_cron = filter_var( $use_remote_cron, FILTER_VALIDATE_BOOLEAN );
 	define( 'ROP_CRON_ALTERNATIVE', $use_remote_cron );
 
-	define( 'ROP_LITE_VERSION', '9.4.6' );
+	define( 'ROP_LITE_VERSION', '9.4.7' );
 	define( 'ROP_LITE_BASE_FILE', __FILE__ );
 	$debug = false;
 	if ( function_exists( 'wp_get_environment_type' ) ) {
@@ -261,6 +261,22 @@ function run_rop() {
 					__( 'What is scheduled to go out next on each of my connected accounts?', 'tweet-old-post' ),
 				),
 				'ability_prefix'    => 'revive',
+			);
+		}
+	);
+
+	add_filter(
+		'tweet_old_post_support_hub_metadata',
+		function () {
+			return array(
+				'is_pro' => defined( 'ROP_PRO_BASEFILE' ),
+				'links'  => array(
+					array(
+						'icon' => 'groups',
+						'text' => __( 'Community Forum', 'tweet-old-post' ),
+						'url'  => 'https://wordpress.org/support/plugin/tweet-old-post/',
+					),
+				),
 			);
 		}
 	);

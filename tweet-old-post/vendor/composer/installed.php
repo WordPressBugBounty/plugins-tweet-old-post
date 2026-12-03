@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/tweet-old-post',
-        'pretty_version' => 'v9.4.6',
-        'version' => '9.4.6.0',
-        'reference' => '94bfcaf8895889ca613e83975806cc847b61fbd4',
+        'pretty_version' => 'v9.4.7',
+        'version' => '9.4.7.0',
+        'reference' => '88a2624b247f118c594bbd6fa0da4e82e0e694c5',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.72',
-            'version' => '3.3.72.0',
-            'reference' => '66036fa0ef8168f7e5a3f7bf06dc88733e1d46db',
+            'pretty_version' => '3.3.74',
+            'version' => '3.3.74.0',
+            'reference' => '3131818293a5c08105d443fa7c476cfe339b0299',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'codeinwp/tweet-old-post' => array(
-            'pretty_version' => 'v9.4.6',
-            'version' => '9.4.6.0',
-            'reference' => '94bfcaf8895889ca613e83975806cc847b61fbd4',
+            'pretty_version' => 'v9.4.7',
+            'version' => '9.4.7.0',
+            'reference' => '88a2624b247f118c594bbd6fa0da4e82e0e694c5',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
