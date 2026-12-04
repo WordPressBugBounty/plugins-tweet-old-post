@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/tweet-old-post',
-        'pretty_version' => 'v9.4.7',
-        'version' => '9.4.7.0',
-        'reference' => '88a2624b247f118c594bbd6fa0da4e82e0e694c5',
+        'pretty_version' => 'v9.4.8',
+        'version' => '9.4.8.0',
+        'reference' => '9b379c59e227a580954651feebbb58255c856c38',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'codeinwp/tweet-old-post' => array(
-            'pretty_version' => 'v9.4.7',
-            'version' => '9.4.7.0',
-            'reference' => '88a2624b247f118c594bbd6fa0da4e82e0e694c5',
+            'pretty_version' => 'v9.4.8',
+            'version' => '9.4.8.0',
+            'reference' => '9b379c59e227a580954651feebbb58255c856c38',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
